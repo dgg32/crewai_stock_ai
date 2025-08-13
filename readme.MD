@@ -3,7 +3,7 @@
 
   
 
-This repository contains code and data for my article "[Building a Stock-Picker with CrewAI](https://dgg32.medium.com/from-paper-clutter-to-financial-clarity-with-make-com-and-gemini-ai-137487f14e33)".
+This repository contains code and data for my article "[Building a Stock-Picker with CrewAI](https://dgg32.medium.com/building-a-stock-picker-with-crewai-5e95d5629343)".
 
 
 
